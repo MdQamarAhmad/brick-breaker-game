@@ -1,0 +1,21 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #000;
+    font-family: Arial, sans-serif;
+}
+
+canvas {
+    background: #000;
+    border: 2px solid #fff;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.12);
+}

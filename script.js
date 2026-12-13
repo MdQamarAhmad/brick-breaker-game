@@ -341,7 +341,6 @@ function startGame() {
   placePlayerAndBall();
 
   musicAudio.play().catch(() => {});
-  musicAudio.pause();
   renderGame();
 }
 
